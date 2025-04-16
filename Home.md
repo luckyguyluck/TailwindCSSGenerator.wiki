@@ -7,8 +7,8 @@
 - 💡 Visual Tailwind utility builder
 - ⚙️ Component-based system (e.g., Width, Height, Padding, Margin)
 - 🧠 Smart blueprint structure for nested components
-- 🧰 Real-time Tailwind class preview
-- 🔐 OTP-protected authentication with Laravel Sanctum
+- 🧰 Real-time Tailwind class preview (coming soon)
+- 🔐 OTP-protected authentication with Laravel Sanctum (coming soon)
 - 💾 Design saving and session recovery (coming soon)
 
 ## 🚀 Getting Started
