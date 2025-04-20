@@ -28,4 +28,4 @@ Or head to [Usage](Usage) to learn how to use each part of the builder.
 
 ## 👥 Author
 
-Made with 🧠 and ☕ by [YagamiLuck](https://github.com/YagamiLuck)
+Made with 🧠 and ☕ by [YagamiLuck](https://github.com/luckyguyluck)
